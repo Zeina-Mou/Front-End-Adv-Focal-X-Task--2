@@ -1,0 +1,209 @@
+/* ─── Testimonials ──── */
+
+.testimonials {
+    padding: 64px 16px;
+    text-align: center;
+}
+
+
+/* ── Slider ── */
+.testimonials__slider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Viewport */
+.testimonials__viewport {
+    flex: 1;
+    overflow: hidden;
+    padding: 6px 8px;
+    margin: -6px -8px;
+}
+
+.testimonials__track {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.4s ease;
+    transform: translateX(calc(var(--index) * (-100% - 24px)));
+}
+
+.testimonials__slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    padding-bottom: 6px;
+    box-sizing: border-box;
+}
+
+.testimonial-card {
+    background: #ffffff;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    box-sizing: border-box;
+    box-shadow: 4px 4px 0px 2px #1e1e1e;
+    height: calc(100% - 12px);
+}
+
+.testimonial-card__avatar {
+    width: 66px;
+    height: 66px;
+    background-color: #ffefe5;
+    border-radius: 50%;
+    border: 2px solid #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.testimonial-card__avatar img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.testimonial-card__name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #262626;
+    margin: 0;
+}
+
+.testimonial-card__stars img {
+    height: 24px;
+    display: block;
+}
+
+.testimonial-card__review {
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    color: #333333;
+    margin: 0;
+    max-width: 320px;
+}
+
+/* ── Arrow ── */
+.testimonials__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 2px solid #262626;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.2s;
+}
+
+.testimonials__arrow:hover:not(:disabled) {
+    background: #ffae80;
+}
+
+.testimonials__arrow:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.testimonials__arrow img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+/* ── Mobile: sidebar arrows hidden, bottom controls shown ── */
+.testimonials__slider .testimonials__arrow {
+    display: none;
+}
+
+.testimonials__mobile-controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+/* ── Tablet: 768px ── */
+@media (min-width: 768px) {
+    .testimonials {
+        padding: 64px 32px;
+    }
+
+    /* Show sidebar arrows */
+    .testimonials__slider .testimonials__arrow {
+        display: flex;
+    }
+
+    /* Hide bottom controls */
+    .testimonials__mobile-controls {
+        display: none;
+    }
+
+    .testimonials__slide {
+        flex: 0 0 calc((100% - 48px) / 3);
+        padding-bottom: 6px;
+        box-sizing: border-box;
+    }
+
+    .testimonial-card {
+        height: calc(100% - 6px);
+    }
+
+    .testimonials__track {
+        gap: 24px;
+        /* shift = index × (card-width + gap) */
+        transform: translateX(calc(var(--index) * ((100% - 48px) / -3 - 24px)));
+    }
+}
+
+/* ── Desktop 1024px ── */
+@media (min-width: 1024px) {
+    .testimonials {
+        padding: 80px 48px;
+    }
+
+    .testimonials__title {
+        font-size: 2.5rem;
+    }
+}
+
+/* ── Wide 1440px ── */
+@media (min-width: 1440px) {
+    .testimonials__slider {
+        max-width: 1320px;
+    }
+
+    .testimonials__slide {
+        flex: 0 0 calc((100% - 48px) / 3);
+    }
+
+    .testimonials__track {
+        gap: 24px;
+        transform: translateX(calc(var(--index) * ((100% - 48px) / -3 - 24px)));
+    }
+}
+
+/* ── Ultra-wide 1920px ── */
+@media (min-width: 1920px) {
+    .testimonials__slider {
+        max-width: 1600px;
+    }
+
+    .testimonials__title {
+        font-size: 3rem;
+    }
+
+    .testimonials__subtitle {
+        font-size: 1.125rem;
+    }
+}

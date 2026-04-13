@@ -1,0 +1,68 @@
+
+:root {
+    /* Colors */
+    --color-announcement-bg: #FFDECC;
+    --color-dark: #262626;
+
+    /* Announcement Bar Images */
+    --announcement-bg-mobile: url('/public/assets/images/Announcement-mobile.png');
+    --announcement-bg-tablet: url('/public/assets/images/Announcement-lap.png');
+    --announcement-bg-desktop: url('/public/assets/images/Announcement-desktop.png');
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* ─── AnnouncementBar ─── */
+
+/* Mobile First: base */
+.announcement-bar {
+    background-color: var(--color-announcement-bg);
+    background-image: var(--announcement-bg-mobile);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    border: 2px solid var(--color-dark);
+    border-radius: 6px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.announcement-bar__link {
+    color: var(--color-dark);
+    text-decoration: none;
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 500;
+}
+
+/* Tablet: 768px > */
+@media (min-width: 768px) {
+    .announcement-bar {
+        background-image: var(--announcement-bg-tablet);
+    }
+
+    .announcement-bar__link {
+        font-size: 1rem;
+        /* 16px */
+    }
+}
+
+/* Desktop: 1024px > */
+@media (min-width: 1024px) {
+    .announcement-bar {
+        background-image: var(--announcement-bg-desktop);
+    }
+
+    .announcement-bar__link {
+        font-size: 1rem;
+    }
+}

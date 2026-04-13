@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+  font-family: "Outfit", sans-serif;
+}
+body {
+  background-color: #FFEFE5;;
+}
+.main-layout-margin {
+  margin: 40px 16px 14px;
+}
+
+@media (min-width: 1024px) {
+  .main-layout-margin {
+      margin: 16px 50px;
+  }
+}
+

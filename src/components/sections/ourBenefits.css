@@ -1,0 +1,123 @@
+/* ─── Our Benefits ─── */
+
+.benefits {
+    padding: 64px 16px;
+}
+
+/* ── Grid ── */
+.benefits__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 68px 40px;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ── Card ── */
+.benefits__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+}
+
+.benefits__card-icon {
+    position: absolute;
+    top: 0px;
+    left: 30px;
+    padding: 16px;
+    background-color: #ffdecc;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.benefits__card-icon img {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+.benefits__card-body {
+    flex: 1;
+    padding: 60px 32px 32px 32px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    border: 2px solid #262626;
+    box-shadow: 4px 4px 0px 2px #1e1e1e;
+    box-sizing: border-box;
+}
+
+.benefits__card-title {
+    font-family: Raleway, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    padding-bottom: 16px;
+    margin: 0;
+    color: #262626;
+}
+
+.benefits__card-description {
+    font-weight: 500;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+    color: #333333;
+}
+@media (max-width: 767px) {
+    .benefits__grid {
+        grid-template-columns: 1fr;
+        gap: 56px 0;
+    }
+}
+/* ── 768px ── */
+@media (min-width: 768px) {
+    .benefits {
+        padding: 64px 32px;
+    }
+
+    .benefits__grid {
+        max-width: 1200px;
+    }
+}
+
+/* ── 1024px ── */
+@media (min-width: 1024px) {
+    .benefits {
+        padding: 80px 48px;
+    }
+
+    .benefits__card-title {
+        font-size: 24px;
+    }
+}
+
+/* ── 1440px ── */
+@media (min-width: 1440px) {
+    .benefits__grid {
+        max-width: 1320px;
+    }
+    .benefits__card-description {
+        max-width: 320px;
+    }
+}
+
+/* ── 1920px ── */
+@media (min-width: 1920px) {
+    .benefits__grid {
+        max-width: 1600px;
+    }
+
+    .benefits__card-title {
+        font-size: 28px;
+    }
+
+    .benefits__card-description {
+        font-size: 1.125rem;
+        max-width: 404px;
+    }
+}
